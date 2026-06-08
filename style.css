@@ -1,0 +1,193 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#0f0f1a;
+    color:white;
+    line-height:1.6;
+}
+
+/* HERO */
+
+.hero{
+    padding:100px 10%;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin:20px 0;
+}
+
+.tag{
+    color:#8a8aff;
+}
+
+.intro{
+    margin-bottom:20px;
+}
+
+.hero-btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:#6c63ff;
+    border-radius:5px;
+    text-decoration:none;
+    color:white;
+}
+
+/* SECTIONS */
+
+section{
+    padding:80px 10%;
+}
+
+h2{
+    margin-bottom:30px;
+    font-size:2rem;
+}
+
+/* DEMARCHE */
+
+.about ul{
+    margin:20px 0;
+}
+
+.about li{
+    margin-bottom:10px;
+}
+
+/* PROJECTS GRID */
+
+.projects-grid{
+    display:flex;
+    flex-direction:column;
+    gap:60px;
+}
+
+/* PROJECT CARD */
+
+.project-card{
+    display:flex;
+    gap:40px;
+    align-items:flex-start;
+}
+
+/* IMAGE (FIX ALIGNEMENT) */
+
+.project-card img{
+    width:300px;
+    min-width:300px; /* 🔥 FIX IMPORTANT */
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* TEXTE */
+
+.overlay{
+    position:static;
+    background:none;
+    padding:0;
+}
+
+/* TEXT STYLE */
+
+.tag-mini{
+    display:inline-block;
+    background:#6c63ff;
+    padding:4px 10px;
+    border-radius:20px;
+    font-size:0.8rem;
+    margin:10px 0;
+}
+
+.desc{
+    margin-bottom:15px;
+    color:#ccc;
+}
+
+.star p{
+    margin-bottom:10px;
+    color:#ddd;
+}
+
+/* LIENS */
+
+a{
+    color:#8a8aff;
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+/* TABLE */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th, td{
+    border:1px solid #444;
+    padding:10px;
+    text-align:left;
+}
+
+/* BLOC SANS IMAGE (ALIGNÉ PARFAITEMENT) */
+
+.project-noimg{
+    width:300px;
+    min-width:300px;
+    height:200px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:#1a1a2e;
+    border-radius:10px;
+
+    padding:20px;
+
+    /* 🔥 AJOUT IMPORTANT */
+    margin-left:0;
+}
+
+.project-noimg h3{
+    text-align:center;
+}
+
+/* CONTACT */
+
+.contact a{
+    color:#6c63ff;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .project-card{
+        flex-direction:column;
+    }
+
+    .project-card img{
+        width:100%;
+        min-width:100%;
+        height:auto;
+    }
+
+    .project-noimg{
+        width:100%;
+        min-width:100%;
+    }
+
+}
